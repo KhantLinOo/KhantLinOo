@@ -1,19 +1,40 @@
 <!-- Profile View Counter Badge -->
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&color=blue&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=KhantLinOo&color=blue&style=flat-square" alt="Profile Views" />
 </p>
 
-<!-- Title / Name -->
-# <p align="center">I'm Khant Lin Oo</p>
+<!-- Animated Greeting & Name -->
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/MartinLaxe/MartinLaxe/main/assets/HandWave.gif" width="30px" alt="Wave">
+  Hi, I'm Khant Lin Oo
+</h1>
+
+<h3 align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Data+Analytics+Professional;Python+%26+Backend+Developer;Data-Driven+Problem+Solver" alt="Typing SVG" />
+  </a>
+</h3>
+
+<br />
 
 ---
 
 ### 🤝 Connect with me
-<a href="www.linkedin.com/in/khant-lin-oo-4b81b1aa" target="blank">
+<a href="https://www.linkedin.com/in/khant-lin-oo-4b81b1aa" target="_blank">
   <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 ---
 
-### 🔭 I'm currently exploring new opportunities in 
-* Data Analyst
+### 🔭 I'm currently exploring new opportunities in
+* Data Analytics, BI Analytics
+
+---
+
+### 🚀 About Me
+
+```text
+├── 📊 Specialized in Data Analytics & Backend Engineering
+├── 🐍 Passionate about Python, SQL, & Building Scalable Data Pipelines
+├── 💡 Focused on turning complex datasets into actionable insights
+└── 🎯 Open to collaboration on data analytics
