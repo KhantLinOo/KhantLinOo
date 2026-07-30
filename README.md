@@ -11,7 +11,7 @@
 
 <h3 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Data+Analytics+Professional;Python+%26+Backend+Developer;Data-Driven+Problem+Solver" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=Data+Analytics+Professional;Data-Driven+Problem+Solver" alt="Typing SVG" />
   </a>
 </h3>
 
@@ -34,7 +34,7 @@
 ### 🚀 About Me
 
 ```text
-├── 📊 Specialized in Data Analytics & Backend Engineering
+├── 📊 Specialized in Data Analytics
 ├── 🐍 Passionate about Python, SQL, & Building Scalable Data Pipelines
 ├── 💡 Focused on turning complex datasets into actionable insights
 └── 🎯 Open to collaboration on data analytics
