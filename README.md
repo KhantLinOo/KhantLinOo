@@ -5,7 +5,7 @@
 
 <!-- Animated Greeting & Name -->
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/MartinLaxe/MartinLaxe/main/assets/HandWave.gif" width="30px" alt="Wave">
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" alt="Wave">
   Hi, I'm Khant Lin Oo
 </h1>
 
